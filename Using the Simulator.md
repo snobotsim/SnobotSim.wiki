@@ -5,22 +5,22 @@ This guide will use the example robot for screenshots.
 
 # Simple Customization
 The first time you boot up the simulator you should see a screen like this
-[Inital Boot](https://github.com/pjreiniger/SnobotSim/wiki/images/InitialStartup.PNG)
+![Inital Boot](https://github.com/pjreiniger/SnobotSim/wiki/images/InitialStartup.PNG)
 
 From here you can put the robot into autonomous, disable it, and see the match time.  You can also change the setting, like the name of the component and hookup encoders to speed controllers.
-[Editing Mode](https://github.com/pjreiniger/SnobotSim/wiki/images/EditingMode.PNG)
+![Editing Mode](https://github.com/pjreiniger/SnobotSim/wiki/images/EditingMode.PNG)
 
 A lot of the settings are simple.  You can click on any of the gear icons to bring up a dialog to change the settings.  Below is an example of changin the solenoid settings
-[Solenoid Editing](https://github.com/pjreiniger/SnobotSim/wiki/images/EditingMode.PNG)
+![Solenoid Editing](https://github.com/pjreiniger/SnobotSim/wiki/images/EditingMode.PNG)
 
 The speed controller settings allow you to [simulate motor responses](Motor Simulation).
-[Static Motor Load Simulation](https://github.com/pjreiniger/SnobotSim/wiki/images/StaticLoadMotorSim.PNG)
+![Static Motor Load Simulation](https://github.com/pjreiniger/SnobotSim/wiki/images/StaticLoadMotorSim.PNG)
 
 The encoder settings allow you to hook up an encoder to a speed controller as a feedback device.  This is very useful for simuating things like your drivetrain or elevator
-[Encoder Settings](https://github.com/pjreiniger/SnobotSim/wiki/images/EncoderSettings.PNG)
+![Encoder Settings](https://github.com/pjreiniger/SnobotSim/wiki/images/EncoderSettings.PNG)
 
 Once you have renamed the components and hooked everything up as you would like, you should see something like this.  Not that the encoders now display count and distance rather than "Not Hooked Up"
-[Encoder Settings](https://github.com/pjreiniger/SnobotSim/wiki/images/SimulatorAfterSetup.PNG)
+![Encoder Settings](https://github.com/pjreiniger/SnobotSim/wiki/images/SimulatorAfterSetup.PNG)
 
 Once you are all set, you can click the "Save Settings" button to persist the changes to disk, and leave edit mode.  Now the next time you start it up, you should see the new names you gave the components
 

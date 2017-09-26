@@ -26,7 +26,7 @@ There are many options for how you can set up the simulator.  The following exam
 * Allows you to keep your code, unit test, and simulation code all in one spot
 * Does require updates to your build.gradle script
 
-See Team 174's [Example](https://github.com/ArcticWarriors/snobot-2017/blob/master/RobotCode/snobot2017/build.gradle) for a detailed implementation.  Below are the key items that need to be added to your script
+See Team 174's [Example](https://github.com/ArcticWarriors/snobot-2017/blob/simulator_improvments/RobotCode/snobot2017/build.gradle) for a detailed implementation.  Below are the key items that need to be added to your script
 * Add Maven URL to the simulator repository 
 ```
 repositories {
