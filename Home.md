@@ -7,5 +7,5 @@ Features:
 * Build to be extendable for custom simulations (camera feedback, ultrasonics, etc)
 
 More in depth documentation is available in these sub-pages
-* [Setup](Setting Up The Simulator)
-* [Using the Simulator](Using The Simulator)
+* [Setup](Setting-Up-The-Simulator)
+* [Using the Simulator](Using-The-Simulator)
