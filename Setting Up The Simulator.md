@@ -13,6 +13,7 @@ plugins {
     id "com.snobot.simulator.plugin.SnobotSimulatorPlugin" version "2018.01.01" // Should point to the latest version
 }
 ```
+
 1. (Optional) Override the simulator version
 ```
 
@@ -20,6 +21,7 @@ snobotSimVersions {
     snobotSimVersion = "0.6.0"
 }
 ```
+
 1. Add a `test` dependecy for the simulator
 ```
 dependencies {
@@ -30,13 +32,16 @@ dependencies {
     testCompile snobotSimJavaCompile()
 }
 ```
+
 1. Add this line (which the plugin should probably do, but I am pretty unexperienced with groovy/gradle) to allow the joystick simulation to work
 ```
 // SnobotSim
 build.dependsOn snobotSimUnzipNativeTools
 ```
+
 1. (Eclipse, first time only) Run the simulator by right clicking on your project -> "Run As" -> "Java Application" -> Search for `com.snobot.simulator`
-1.1 This will run the example robot so you can play around with the simulator.  Follow the next step to adjust it to run your robots code
+    * This will run the example robot so you can play around with the simulator.  Follow the next step to adjust it to run your robots code
+
 1. Update the recently created file `<project_dir>/simulator_config/simulator_config.properties`, and change the `robot_class` to reflect the fully qualified class name of your robot
 
 # Option 2 - Eclipse Project Dependency
