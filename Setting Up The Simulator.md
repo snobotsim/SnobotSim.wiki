@@ -37,7 +37,7 @@ build.dependsOn snobotSimUnzipNativeTools
 ```
 1. (Eclipse, first time only) Run the simulator by right clicking on your project -> "Run As" -> "Java Application" -> Search for `com.snobot.simulator`
 1.1 This will run the example robot so you can play around with the simulator.  Follow the next step to adjust it to run your robots code
-1. Update the recently created file `<project_dir>/simulator_config.properties`, and change the `robot_class` to reflect the fully qualified class name of your robot
+1. Update the recently created file `<project_dir>/simulator_config/simulator_config.properties`, and change the `robot_class` to reflect the fully qualified class name of your robot
 
 # Option 2 - Eclipse Project Dependency
 * Easiest to set up if you are using Eclipse as your development IDE
@@ -52,7 +52,7 @@ build.dependsOn snobotSimUnzipNativeTools
     1. Right click on the simulator project you just imported, and go to "Build Path"->"Configure Build Path"
     1. On the "Project" tab of the popup, click "Add" and select the checkbox for your robot project
 1. Setup the configuration file
-    1. In the simulator project there is a "user_config" folder with a "simulator_config.properties"
+    1. In the simulator project there is a "simulator_config" folder with a "simulator_config.properties"
     1. Update the "robot_class" property to point to your fully qualified robot class name
 1. Run the simulator
     1. Right clicking on the simulator project, and selecting "Run As..." -> "Java Application"
