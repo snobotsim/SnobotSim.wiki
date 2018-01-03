@@ -1,5 +1,5 @@
 
-Once you have the simulator (set up)[Setting Up The Simulator] and ready to use you can customize it for your robot.  If you haven't set up your robot yet, running it with no modifications will bring up an example robot for you to play around with
+Once you have the simulator [set up](Setting Up The Simulator) and ready to use you can customize it for your robot.  If you haven't set up your robot yet, running it with no modifications will bring up an example robot for you to play around with
 
 This guide will use the example robot for screenshots.
 

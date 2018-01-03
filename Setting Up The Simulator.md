@@ -1,10 +1,49 @@
 There are many options for how you can set up the simulator.  The following examples are listed in the recommended order, increasing in complexity.  If you ares using C++ instead of java, check out the [C++ Setup Guide](CppGuide)
 
-# Option 1 - Eclipse Project Dependency
+# Option 1 - GradleRIO
+* Does not require a second project be created/copied
+* Allows you to keep your code, unit test, and simulation code all in one spot
+* Requires updates to your build.gradle script past what is necessary for basic GradleRIO setup
+
+1. Add the SnobotSimulatorPlugin to your script
+```
+plugins {
+    id "java"
+    id "jaci.openrio.gradle.GradleRIO" version "2018-beta-5b"// Should point to the latest version
+    id "com.snobot.simulator.plugin.SnobotSimulatorPlugin" version "2018.01.01" // Should point to the latest version
+}
+```
+1. (Optional) Override the simulator version
+```
+
+snobotSimVersions {
+    snobotSimVersion = "0.6.0"
+}
+```
+1. Add a `test` dependecy for the simulator
+```
+dependencies {
+
+    compile wpilib()
+    
+    testCompile snobotSimCompile()
+    testCompile snobotSimJavaCompile()
+}
+```
+1. Add this line (which the plugin should probably do, but I am pretty unexperienced with groovy/gradle) to allow the joystick simulation to work
+```
+// SnobotSim
+build.dependsOn snobotSimUnzipNativeTools
+```
+1. (Eclipse, first time only) Run the simulator by right clicking on your project -> "Run As" -> "Java Application" -> Search for `com.snobot.simulator`
+1.1 This will run the example robot so you can play around with the simulator.  Follow the next step to adjust it to run your robots code
+1. Update the recently created file `<project_dir>/simulator_config.properties`, and change the `robot_class` to reflect the fully qualified class name of your robot
+
+# Option 2 - Eclipse Project Dependency
 * Easiest to set up if you are using Eclipse as your development IDE
 * Requires no change to your robot's project
 
-## Installation instfuctions:
+## Installation instuctions:
 1. Download the [Quickstart](https://github.com/pjreiniger/SnobotSim/tree/master/scripts) zip file
 1. Import the project into eclipse
     1. Right click on with whitespace in the "Package Explorer" and select "Import..." -> "Existing project into workspace"
@@ -19,44 +58,3 @@ There are many options for how you can set up the simulator.  The following exam
     1. Right clicking on the simulator project, and selecting "Run As..." -> "Java Application"
     2. Search for and select com.snobot.simulator.Main
 1. The simulator should start up, and you should see the components that make up your robot
-
-# Option 2 - Gradle
-* Best choice if you are using GradleRIO (Highly Recommend!)
-* Does not require a second project be created/copied
-* Allows you to keep your code, unit test, and simulation code all in one spot
-* Does require updates to your build.gradle script
-
-See Team 174's [Example](https://github.com/ArcticWarriors/snobot-2017/blob/simulator_improvments/RobotCode/snobot2017/build.gradle) for a detailed implementation.  Below are the key items that need to be added to your script
-* Add Maven URL to the simulator repository 
-```
-repositories {
-    mavenCentral()
-
-    maven {
-        url "http://raw.githubusercontent.com/pjreiniger/maven_repo/master/"
-    }
-}
-```
-* Add simulator dependencies
-```
-    testCompile    'com.snobot.simulator:snobot_sim_gui:+:all'
-    testRuntime    'com.snobot.simulator:snobot_sim_java:+:uber_native-linux'
-    testRuntime    'com.snobot.simulator:snobot_sim_java:+:uber_native-windows'
-```
-* Build your project
-* Run the simulator
-    1. Right clicking on the simulator project, and selecting "Run As..." -> "Java Application"
-    1. Search for and select com.snobot.simulator.Main
-    1. Note: I have personally found it easier to copy the Main class from the [simulator repo](https://github.com/pjreiniger/SnobotSim/blob/cleanup/snobot_sim_gui/snobot_sim/com/snobot/simulator/Main.java) so that you have multiple run configurations for the project
-* The simulator should start up, and you should see the components that make up your robot
-
-
-# Option 3: Plugin
-* This requires the most manual (or scripted) steps in order to run the simulator
-* Requires the simulator application be downloaded to your computer
-* Requires you to build your robot code into a library, and have that jar file get dumped into the plugin directory of the simulator
-* This is the best way to do C++ simulation
-1. Download the standalone application from [here](https://github.com/pjreiniger/maven_repo/tree/master/com/snobot/simulator/snobot_sim_gui_application/0.2)
-1. Build your robot code into a jar (you are on your own for this one.  You can use a script like gradle or ant, or use eclipse "export->java->jar"
-1. Place the jar into the simulators plugin folder
-1. Run the simulator script in <application_folder>/bin/snobot_sim_gui.bat (or snobot_sim_gui on Unix systems)
