@@ -10,8 +10,8 @@ There are many options for how you can set up the simulator.  The following exam
 ```
 plugins {
     id "java"
-    id "jaci.openrio.gradle.GradleRIO" version "2018.01.07"// Should point to the [latest version](https://login.gradle.org/plugin/jaci.openrio.gradle.GradleRIO)
-    id "com.snobot.simulator.plugin.SnobotSimulatorPlugin" version "2018.01.01" // Should point to the [latest version](https://login.gradle.org/plugin/com.snobot.simulator.plugin.SnobotSimulatorPlugin)
+    id "jaci.openrio.gradle.GradleRIO" version "2018.01.07"// Should point to the at https://login.gradle.org/plugin/jaci.openrio.gradle.GradleRIO
+    id "com.snobot.simulator.plugin.SnobotSimulatorPlugin" version "2018.01.01" // Should point to the latest version at https://login.gradle.org/plugin/com.snobot.simulator.plugin.SnobotSimulatorPlugin
 }
 ```
 
@@ -19,7 +19,9 @@ plugins {
 ```
 
 snobotSimVersions {
-    // Check the [Release](https://github.com/pjreiniger/SnobotSim/releases) page for the latest release.  The wiki might not always be updated in sync with the releases
+    // Check the the project releases for the latest release.
+    // This wiki not always be in sync with the latest and greatest
+    // https://github.com/pjreiniger/SnobotSim/releases
     snobotSimVersion = "0.7.0"
 }
 ```
