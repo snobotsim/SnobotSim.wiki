@@ -4,21 +4,23 @@ There are many options for how you can set up the simulator.  The following exam
 * Does not require a second project be created/copied
 * Allows you to keep your code, unit test, and simulation code all in one spot
 * Requires updates to your build.gradle script past what is necessary for basic GradleRIO setup
+* FRC 174 plans on using this, so you can always check up with [what we are doing](https://github.com/ArcticWarriors/snobot-2018/blob/master/RobotCode/snobot2018/build.gradle)
 
 1. Add the SnobotSimulatorPlugin to your script
 ```
 plugins {
     id "java"
-    id "jaci.openrio.gradle.GradleRIO" version "2018-beta-5b"// Should point to the latest version
-    id "com.snobot.simulator.plugin.SnobotSimulatorPlugin" version "2018.01.01" // Should point to the latest version
+    id "jaci.openrio.gradle.GradleRIO" version "2018.01.07"// Should point to the [latest version](https://login.gradle.org/plugin/jaci.openrio.gradle.GradleRIO)
+    id "com.snobot.simulator.plugin.SnobotSimulatorPlugin" version "2018.01.01" // Should point to the [latest version](https://login.gradle.org/plugin/com.snobot.simulator.plugin.SnobotSimulatorPlugin)
 }
 ```
 
-2. (Optional) Override the simulator version
+2. (Optional) Override the simulator version.
 ```
 
 snobotSimVersions {
-    snobotSimVersion = "0.6.0"
+    // Check the [Release](https://github.com/pjreiniger/SnobotSim/releases) page for the latest release.  The wiki might not always be updated in sync with the releases
+    snobotSimVersion = "0.7.0"
 }
 ```
 
