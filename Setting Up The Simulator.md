@@ -53,7 +53,7 @@ build.dependsOn snobotSimUnzipNativeTools
 * Requires no change to your robot's project
 
 ## Installation instuctions:
-1. Download the [Quickstart](https://github.com/pjreiniger/SnobotSim/tree/master/scripts) zip file
+1. Download the [Quickstart](https://github.com/pjreiniger/maven_repo/tree/master/com/snobot/simulator/snobot_sim_gui_eclipse_boilerplate) zip file.  Go into the newset folder and grab the latest version of `snobot_sim_gui_eclipse_boilerplate-<version>.zip`, and unzip it somewhere onto your computer.
 1. Import the project into eclipse
     1. Right click on with whitespace in the "Package Explorer" and select "Import..." -> "Existing project into workspace"
     1. Navigate to where you unzipped the quickstart
