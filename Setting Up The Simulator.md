@@ -46,7 +46,8 @@ build.dependsOn snobotSimUnzipNativeTools
 5. (Eclipse, first time only) Run the simulator by right clicking on your project -> "Run As" -> "Java Application" -> Search for `com.snobot.simulator`
     * This will run the example robot so you can play around with the simulator.  Follow the next step to adjust it to run your robots code
 
-6. Update the recently created file `<project_dir>/simulator_config/simulator_config.properties`, and change the `robot_class` to reflect the fully qualified class name of your robot. *NOTE:* The `simulator_config` directory does not come as part of the plugin.  It requires running the simulator once, at which point it gets auto-generated
+6. Update the recently created file `<project_dir>/simulator_config/simulator_config.properties`, and change the `robot_class` to reflect the fully qualified class name of your robot. 
+**NOTE:** The `simulator_config` directory does not come as part of the plugin.  It requires running the simulator once, at which point it gets auto-generated
 
 # Option 2 - Eclipse Project Dependency
 * Easiest to set up if you are using Eclipse as your development IDE
