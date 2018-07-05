@@ -1,5 +1,5 @@
 
-Once you have the simulator [set up](Setting Up The Simulator) and ready to use you can customize it for your robot.  If you haven't set up your robot yet, running it with no modifications will bring up an example robot for you to play around with
+Once you have the simulator [set up](Setting-Up-The-Simulator) and ready to use you can customize it for your robot.  If you haven't set up your robot yet, running it with no modifications will bring up an example robot for you to play around with
 
 This guide will use the example robot for screenshots.
 
@@ -64,8 +64,9 @@ You have the option to extend the simulator and create custom simulator componen
 * Update an Ultrasonic's distance based on the position of the robot to simulate approaching a wall
 * Simulate limit switches being pressed by looking at the position of your elevator.  Useful for testing your "don't keep going up if the top limit switch is pressed" algorithms
 * [Simulate camera](https://github.com/ArcticWarriors/snobot-2017/blob/simulator_improvments/RobotCode/snobot2017/simulator/com/snobot/simulator/robot_sim/snobot2017/CameraSimulator.java) feedback based on the position of the robot.  You can add in things like delays and/or a low frame rate to test the robustness of your consumer logic
+* [Simulator Custom SPI devices](https://github.com/ArcticWarriors/snobot-2018/blob/master/RobotCode/snobot2018/simulator_extensions/org/snobot/simulator2018/DotstarSimulator.java) so you can visualize 3rd party hardware devices, or tie them into your robot feedback
 
-In order to achieve this, you need to [override](https://github.com/ArcticWarriors/snobot-2017/blob/simulator_improvments/RobotCode/snobot2017/simulator/com/snobot/simulator/robot_sim/snobot2017/Snobot2017Simulator.java) the base simulator object
+In order to achieve this, you need to [override](https://github.com/ArcticWarriors/snobot-2018/blob/master/RobotCode/snobot2018/simulator_extensions/org/snobot/simulator2018/Snobot2018Simulator.java) the base simulator object
 
 
 ```
