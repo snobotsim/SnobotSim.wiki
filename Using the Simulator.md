@@ -16,7 +16,7 @@ A lot of the settings are simple.  You can click on any of the gear icons to bri
 The speed controller settings allow you to [simulate motor responses](Motor Simulation).
 ![Static Motor Load Simulation](https://github.com/pjreiniger/SnobotSim/wiki/images/StaticLoadMotorSim.PNG)
 
-The encoder settings allow you to hook up an encoder to a speed controller as a feedback device.  This is very useful for simuating things like your drivetrain or elevator
+The encoder settings allow you to hook up an encoder to a speed controller as a feedback device.  This is very useful for simulating things like your drivetrain or elevator
 ![Encoder Settings](https://github.com/pjreiniger/SnobotSim/wiki/images/EncoderSettings.PNG)
 
 Once you have renamed the components and hooked everything up as you would like, you should see something like this.  Not that the encoders now display count and distance rather than "Not Hooked Up"
@@ -25,7 +25,7 @@ Once you have renamed the components and hooked everything up as you would like,
 Once you are all set, you can click the "Save Settings" button to persist the changes to disk, and leave edit mode.  Now the next time you start it up, you should see the new names you gave the components
 
 ## Advanced Built In Simulators
-Unfortounatly not all of the available simulation options are available for configuring from the GUI and must be done manually by editing the config file.
+Unfortunately not all of the available simulation options are available for configuring from the GUI and must be done manually by editing the config file.
 
 ### SPI and I2C components
 WPI provides libraries for interfacing with several SPI and I2C gyros and accelerometers.  Some of these implementations require a response during construction of the object, and the simulator cannot always figure out what component you have created, and thus the WPI code may say that it didn't find the sensor.  In order to avoid this issue, you are required to specify what I2C/SPI port has what object hooked up to it.  Here is an example of the code you would need to add to your yaml configuration file
