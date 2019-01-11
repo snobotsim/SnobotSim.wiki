@@ -1,5 +1,8 @@
 There are many options for how you can set up the simulator.  The following examples are listed in the recommended order, increasing in complexity.  If you ares using C++ instead of java, check out the [C++ Setup Guide](CppGuide)
 
+
+You can also check out some pre-made [examples](https://github.com/pjreiniger/SnobotSimExamples)
+
 # GradleRIO updates
 
 1. Add the SnobotSimulatorPlugin to your script
@@ -58,5 +61,7 @@ dependencies {
     1. You should be able to trick eclipse into running it as a standard project as well.  If you use gradle to generate the .project and .classpath files by running `gradlew eclipse`, you should be able to run your project as a java application.  The first time you do this, you might need to specify a "Main Class"; you can search for `com.snobot.simulator` to find the simulator launcher.
 
 5. Update the recently created file `<project_dir>/simulator_config/simulator_config.properties`, and change the `robot_class` to reflect the fully qualified class name of your robot. 
+
 **NOTE:** The `simulator_config` directory does not come as part of the plugin.  It requires running the simulator once, at which point it gets auto-generated
+
 **NOTE++:** This is hokey and will be updated to use the knowledge defined in your GradleRIO configuration to automagically set this up for you. Sorry for the inconvenience
