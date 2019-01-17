@@ -46,16 +46,7 @@ snobotSim {
 }
 ```
 
-3. Add a `test` dependecy for the simulator
-```
-dependencies {
-
-    compile wpilib()
-    
-    testCompile snobotSimCompile()
-    testCompile snobotSimJavaCompile()
-}
-```
+3. (Optional) Setup the simulator for custom simulations, and ability to run unit tests with SnobotSim as a backend. Check out this [example](https://github.com/pjreiniger/SnobotSimExamples/blob/master/JavaWithI2CAndSPISims/build.gradle) for how you can add extensions.
 
 4. Run the simulator by executing the task `runJavaSnobotSim`.  IDE's like eclipse and intellij can do this, but you can always do it on the command line using `gradlew runJavaSnobotSim`
     1. You should be able to trick eclipse into running it as a standard project as well.  If you use gradle to generate the .project and .classpath files by running `gradlew eclipse`, you should be able to run your project as a java application.  The first time you do this, you might need to specify a "Main Class"; you can search for `com.snobot.simulator` to find the simulator launcher.
